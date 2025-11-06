@@ -1,0 +1,17 @@
+{
+  "chat.server": "服务器",
+  "chat.team": "队伍",
+  "key.chatscreen.open_chat_screen": "打开聊天屏幕",
+  "multiplayer.chatscreen.not_available": "聊天屏幕仅在多人游戏世界中可用",
+
+  "chat_screen.no_chat": "选择一个聊天",
+  "chat_screen.input_empty": "输入消息...",
+  "chat_screen.add_person": "添加玩家",
+  "chat_screen.scroll_to_bottom": "返回底部",
+  "chat_screen.offline": "离线",
+  "rc.delete_person": "删除",
+  "rc.chat_with": "与%s聊天",
+  "rc.copy_as_text": "复制为文本",
+
+  "gui.socialInteractions.start_chat": "开始聊天"
+}

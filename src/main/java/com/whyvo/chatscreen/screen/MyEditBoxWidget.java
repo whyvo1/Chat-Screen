@@ -1,0 +1,26 @@
+package com.whyvo.chatscreen.screen;
+
+import net.minecraft.client.font.TextRenderer;
+import net.minecraft.client.gui.DrawContext;
+import net.minecraft.client.gui.widget.EditBoxWidget;
+import net.minecraft.text.Text;
+import org.lwjgl.glfw.GLFW;
+
+public class MyEditBoxWidget extends EditBoxWidget {
+    public MyEditBoxWidget(TextRenderer textRenderer, int x, int y, int width, int height, Text placeholder, Text message) {
+        super(textRenderer, x, y, width, height, placeholder, message);
+    }
+
+    @Override
+    public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
+        return keyCode != GLFW.GLFW_KEY_ENTER && keyCode != GLFW.GLFW_KEY_KP_ENTER && super.keyPressed(keyCode, scanCode, modifiers);
+    }
+
+    @Override
+    protected void renderOverlay(DrawContext context) {
+    }
+
+    @Override
+    protected void drawBox(DrawContext context) {
+    }
+}
