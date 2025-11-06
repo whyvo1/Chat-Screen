@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.whyvo.chatscreen.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MessageHandlerMixin",
+    "SocialInteractionsManagerMixin",
+    "SIPLEMixin"
+  ],
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "chatscreen",
+	"version": "${version}",
+	"name": "Chat Screen",
+	"description": "Chat screen in Minecraft",
+	"authors": [
+		"Whyvo"
+	],
+	"license": "MIT",
+	"icon": "assets/chatscreen/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.whyvo.chatscreen.ChatScreenMain"
+		]
+	},
+	"mixins": [
+		"chatscreen.mixins.json"
+	],
+	"accessWidener" : "chatscreen.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
