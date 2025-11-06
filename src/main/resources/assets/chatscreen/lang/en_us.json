@@ -1,0 +1,17 @@
+{
+  "chat.server": "Server",
+  "chat.team": "Team",
+  "key.chatscreen.open_chat_screen": "Open Chat Screen",
+  "multiplayer.chatscreen.not_available": "The Chat Screen is only available in Multiplayer worlds",
+
+  "chat_screen.no_chat": "Select a chat",
+  "chat_screen.input_empty": "Type message...",
+  "chat_screen.add_person": "Add player",
+  "chat_screen.scroll_to_bottom": "Go to bottom",
+  "chat_screen.offline": "Offline",
+  "rc.delete_person": "Delete",
+  "rc.chat_with": "Chat with %s",
+  "rc.copy_as_text": "Copy as text",
+
+  "gui.socialInteractions.start_chat": "Start chat"
+}
