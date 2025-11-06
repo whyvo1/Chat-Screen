@@ -1,2 +1,2 @@
 # Chat-Screen
-A minecraft mod
+A modern chat screen in Minecraft.
