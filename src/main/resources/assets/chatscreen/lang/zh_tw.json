@@ -1,0 +1,17 @@
+{
+  "chat.server": "伺服器",
+  "chat.team": "隊伍",
+  "key.chatscreen.open_chat_screen": "開啟聊天螢幕",
+  "multiplayer.chatscreen.not_available": "聊天螢幕僅適用於多人遊戲世界",
+
+  "chat_screen.no_chat": "選擇一個聊天",
+  "chat_screen.input_empty": "輸入訊息...",
+  "chat_screen.add_person": "添加玩家",
+  "chat_screen.scroll_to_bottom": "返回底部",
+  "chat_screen.offline": "離線",
+  "rc.delete_person": "刪除",
+  "rc.chat_with": "與%s聊天",
+  "rc.copy_as_text": "複製為文字",
+
+  "gui.socialInteractions.start_chat": "開始聊天"
+}
