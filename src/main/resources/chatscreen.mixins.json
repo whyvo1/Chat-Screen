@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.whyvo.chatscreen.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "chatscreen.refmap.json",
+  "client": [
+    "MessageHandlerMixin",
+    "SocialInteractionsManagerMixin",
+    "SIPLEMixin"
+  ],
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
